@@ -20,10 +20,10 @@
 (Xây dựng các trường hợp kiểm thử)
 
 3. Nội dung đã sử dụng
-•	Tham khảo : + ý tưởng phân chia các chức năng.
-              + cách tổ chức lớp và phương thức.
-              + thuật toán tính hóa đơn.
-              + cách xử lý chi phí khi có nhiều người ở chung phòng.
+•	Tham khảo : ý tưởng phân chia các chức năng;
+   cách tổ chức lớp và phương thức;
+   thuật toán tính hóa đơn;
+   cách xử lý chi phí khi có nhiều người ở chung phòng.
 
 4. Nội dung đã chỉnh sửa hoặc không sử dụng
 •	Nhóm tự điều chỉnh cấu trúc chương trình cho phù hợp với yêu cầu môn học.
