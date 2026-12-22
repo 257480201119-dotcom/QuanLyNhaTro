@@ -3,20 +3,15 @@
 •	Mục đích: Hỗ trợ phân tích yêu cầu, thiết kế chương trình và giải thích thuật toán.
 
 2. Nhật ký sử dụng AI
-2.1:	
-- Phân tích yêu cầu bài toán quản lý tiền thuê nhà trọ.	
+2.1:	- Phân tích yêu cầu bài toán quản lý tiền thuê nhà trọ.	
 (Tham khảo các chức năng chính)
-2.2:
-- Gợi ý thiết kế các lớp trong C++ OOP.	
+2.2:  - Gợi ý thiết kế các lớp trong C++ OOP.	
 (Tham khảo cấu trúc lớp)
-2.3:	
-- Hướng dẫn tính tiền điện, nước theo chỉ số.	
+2.3:	- Hướng dẫn tính tiền điện, nước theo chỉ số.	
 (Tham khảo thuật toán)
-2.4:	
-- Cách chia tiền cho người ở ghép và xử lý phần dư.	
+2.4:	- Cách chia tiền cho người ở ghép và xử lý phần dư.	
 (Tham khảo phương pháp làm tròn)
-2.5:	
-- Hướng dẫn kiểm thử chương trình.
+2.5:	- Hướng dẫn kiểm thử chương trình.
 (Xây dựng các trường hợp kiểm thử)
 
 3. Nội dung đã sử dụng
